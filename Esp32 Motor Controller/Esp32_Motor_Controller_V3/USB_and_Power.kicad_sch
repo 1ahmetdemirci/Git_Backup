@@ -4532,7 +4532,7 @@
 				)
 			)
 		)
-		(property "Value" "AP63300WU-7"
+		(property "Value" "AP63300/301WU-7"
 			(at 80.01 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6349,7 +6349,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uF_0603"
+		(property "Value" "22uF_1206"
 			(at 143.002 54.102 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8174,7 +8174,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uF_0603"
+		(property "Value" "22uF_1206"
 			(at 151.892 53.34 90)
 			(show_name no)
 			(do_not_autoplace no)
