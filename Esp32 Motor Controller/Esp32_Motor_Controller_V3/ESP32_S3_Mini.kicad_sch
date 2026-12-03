@@ -5275,7 +5275,7 @@
 	)
 	(wire
 		(pts
-			(xy 257.81 60.96) (xy 257.81 66.04)
+			(xy 271.78 60.96) (xy 271.78 66.04)
 		)
 		(stroke
 			(width 0)
@@ -5705,6 +5705,16 @@
 	)
 	(wire
 		(pts
+			(xy 264.16 66.04) (xy 257.81 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9214aab0-21fe-4eff-82f1-9900f2da881e")
+	)
+	(wire
+		(pts
 			(xy 66.04 147.32) (xy 59.69 147.32)
 		)
 		(stroke
@@ -6032,6 +6042,16 @@
 			(type default)
 		)
 		(uuid "c32e85f1-dd67-43b9-8930-c23ec18f3176")
+	)
+	(wire
+		(pts
+			(xy 271.78 66.04) (xy 269.24 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c577e193-b6a5-468b-964e-68277300198f")
 	)
 	(wire
 		(pts
@@ -9177,7 +9197,7 @@
 	)
 	(global_label "RTC_INT"
 		(shape input)
-		(at 257.81 60.96 90)
+		(at 271.78 60.96 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9187,7 +9207,7 @@
 		)
 		(uuid "c0b341a4-166b-416c-9cd4-25d1b040996d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 257.81 50.5967 90)
+			(at 271.78 50.5967 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10058,6 +10078,131 @@
 			(project "Esp32_Motor_Controller"
 				(path "/10b48002-221f-4459-b92b-b1093431752c/ac67d753-f863-42b5-9b78-46d89a2b7bf7"
 					(reference "#PWR043")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 266.7 66.04 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "136e6174-e65d-40d1-9462-3812d5efc55e")
+		(property "Reference" "R18"
+			(at 268.478 63.5 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k_0603"
+			(at 269.748 68.834 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 266.7 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 266.7 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 266.7 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "link" "https://www.ozdisan.com/p/smt-smd-ve-cip-direncler-194/royalohm-0603saj0103tde-344187"
+			(at 266.7 66.04 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Link" ""
+			(at 266.7 66.04 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacture" ""
+			(at 266.7 66.04 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacture part number" ""
+			(at 266.7 66.04 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3a305e04-0c31-4dfc-a388-629bda9d055e")
+		)
+		(pin "2"
+			(uuid "eddaab49-e0dc-43b4-b04f-80c85d924f16")
+		)
+		(instances
+			(project "Esp32_Motor_Controller"
+				(path "/10b48002-221f-4459-b92b-b1093431752c/ac67d753-f863-42b5-9b78-46d89a2b7bf7"
+					(reference "R18")
 					(unit 1)
 				)
 			)

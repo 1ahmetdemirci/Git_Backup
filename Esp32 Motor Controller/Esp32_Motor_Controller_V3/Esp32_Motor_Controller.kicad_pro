@@ -554,7 +554,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "ESP32_Motor_Controller_Gerber/",
+      "plot": "ESP32_Motor_Controller_Gerber_SON/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
