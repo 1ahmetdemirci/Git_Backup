@@ -10105,8 +10105,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k_0603"
-			(at 269.748 68.834 90)
+		(property "Value" "DNP_10k_0603"
+			(at 273.558 68.834 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

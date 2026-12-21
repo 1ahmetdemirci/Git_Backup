@@ -84,7 +84,7 @@
 			(mirror no)
 			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "ESP32_Motor_Controller_Gerber_SON/")
+			(outputdirectory "Esp32_Motor_Controller_Gerber_Son/")
 		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
