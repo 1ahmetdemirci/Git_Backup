@@ -50,6 +50,7 @@
 		)
 		(capping no)
 		(filling no)
+		(aux_axis_origin 19.575 70.25)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -17311,6 +17312,24 @@
 			)
 			(justify left bottom)
 		)
+	)
+	(point
+		(at 19.575 70.25)
+		(size 1)
+		(layer "F.Cu")
+		(uuid "b0e3486f-ebf5-4400-97c3-5771cb466e29")
+	)
+	(point
+		(at 19.6 70.225)
+		(size 1)
+		(layer "F.Cu")
+		(uuid "b6eb82ac-713b-46c9-a532-db97ae57a7e1")
+	)
+	(point
+		(at 19.625 70.2)
+		(size 1)
+		(layer "F.Cu")
+		(uuid "1a6bc33c-44ca-4e92-a93c-dad95d747688")
 	)
 	(segment
 		(start 49.11 40.7)
