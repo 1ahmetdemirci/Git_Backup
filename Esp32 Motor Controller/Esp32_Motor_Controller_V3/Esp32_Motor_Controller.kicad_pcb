@@ -2556,7 +2556,7 @@
 				)
 			)
 		)
-		(property "Value" "10k_0603"
+		(property "Value" "DNP_10k_0603"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "7cd699a2-4028-45c1-aad6-43b245e5582a")
